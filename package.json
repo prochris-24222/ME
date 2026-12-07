@@ -1,0 +1,23 @@
+{
+  "name": "glo-and-chris-date-night",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Romantic multi-page React & Express Google Meet date night & virtual world tour for Glo & Chris",
+  "scripts": {
+    "dev:client": "vite",
+    "dev:server": "node --watch server.js",
+    "build": "vite build",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mqtt": "^5.17.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}
